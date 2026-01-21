@@ -1,4 +1,4 @@
-package com.example.classify_image_assets.ui.theme
+package com.example.classifyimageassets.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

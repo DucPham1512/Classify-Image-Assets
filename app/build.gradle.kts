@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.classify_image_assets"
+    namespace = "com.example.classifyimageassets"
     compileSdk {
         version = release(36)
     }

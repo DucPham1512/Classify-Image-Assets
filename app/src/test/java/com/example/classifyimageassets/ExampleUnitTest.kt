@@ -1,4 +1,4 @@
-package com.example.classify_image_assets
+package com.example.classifyimageassets
 
 import org.junit.Test
 

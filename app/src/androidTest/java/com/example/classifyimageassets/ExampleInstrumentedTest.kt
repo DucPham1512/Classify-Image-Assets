@@ -1,4 +1,4 @@
-package com.example.classify_image_assets
+package com.example.classifyimageassets
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
